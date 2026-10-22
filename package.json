@@ -1,0 +1,19 @@
+{
+  "name": "cafe-commandes",
+  "version": "1.0.0",
+  "description": "Prise de commandes d'un coffee shop (projet support du TP OpenCode)",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "start": "node src/cli.ts",
+    "typecheck": "tsc"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.5",
+    "typescript": "^7.0.2"
+  }
+}
