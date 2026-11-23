@@ -1,2 +1,6 @@
 node_modules/
 .DS_Store
+.claude/settings.local.json
+.claude/journal.log
+.claude/mcp-trace.log
+.claude/radiographies/
