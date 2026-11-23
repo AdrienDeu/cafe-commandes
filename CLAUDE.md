@@ -27,3 +27,9 @@ Petit projet en couches, où les données vont du catalogue vers l'affichage :
 - Aucune dépendance npm sans accord de l'équipe.
 - Messages d'erreur en français.
 - Les imports internes gardent l'extension `.ts` (requis par l'exécution native).
+
+## Défauts connus (à retirer une fois corrigés)
+
+- Une taille inconnue (`espresso:XL`) n'est pas validée : le total devient `NaN`.
+- `formatPrice` affiche mal les montants négatifs (`-4,-60 €` au lieu de `-3,60 €`).
+- La CLI plante avec une trace d'appels sur une quantité invalide (`espresso:M:0`) et sort avec le code 0 sur une taille inconnue.

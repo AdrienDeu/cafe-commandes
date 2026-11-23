@@ -10,6 +10,9 @@ export class Cart {
   private lines: Line[] = [];
 
   add(drinkId: string, size: Size = 'S', quantity = 1): void {
+    if (!Number.isInteger(quantity) || quantity < 1) {
+      throw new RangeError(`Quantité invalide : ${quantity} (entier ≥ 1 attendu)`);
+    }
     if (!findDrink(drinkId)) {
       throw new Error(`Boisson inconnue : ${drinkId}`);
     }
