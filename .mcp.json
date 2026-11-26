@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "cafe": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "outils/mcp-cafe.mjs"
+      ],
+      "env": {}
+    }
+  }
+}
